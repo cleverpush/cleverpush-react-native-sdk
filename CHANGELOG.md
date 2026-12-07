@@ -1,3 +1,8 @@
+## 1.7.34 (07.12.2026)
+* Added per-notification presentation options for Android and iOS. 
+* Implemented a failure callback for the `setSubscriptionTopics()` method. 
+* Updated to the latest native Android SDK.
+
 ## 1.7.33 (28.09.2026)
 * Updated to latest iOS + Android SDKs
 
